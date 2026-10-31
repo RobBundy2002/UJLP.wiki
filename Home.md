@@ -17,6 +17,10 @@ Documentation for maintaining the Undergraduate Journal of Law and Politics webs
 | Understand the automated repository checks | [Automation and Maintenance](Automation-and-Maintenance) |
 | Fix a common error | [Troubleshooting](Troubleshooting) |
 
+## Architecture diagrams
+
+Start with the [system and frontend diagrams](Architecture), then explore [database relationships](Data-Architecture), [authentication and upload flows](Authentication-and-Workflows), and [deployment and automation](Delivery-Architecture). These are implementation diagrams, with source references and current limitations.
+
 ## What the site includes
 
 Journal issues, PDF downloads, online article readers, research areas, staff profiles, announcements, meeting recaps, and a member network backed by Supabase.
