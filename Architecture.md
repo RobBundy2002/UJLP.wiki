@@ -136,7 +136,11 @@ flowchart TB
     Announcements --> Archive[MeetingArchive]
     Archive --> Editor[MeetingRecapEditor]
     Network --> Verification[AffiliationVerification]
+    Journal --> Book[IssueBook and My Bookshelf]
     Journal --> Metadata[journalData and articleTexts]
+    Book --> ReadingStorage[Browser reading state]
+    Book --> JournalAPI[journalCommunity - follows and discussion]
+    Network --> Bluebook[Bluebook Reference in Resources]
     Staff --> StaffData[staffData / ProfilePictures / portraitFraming]
     Network --> AlumniAPI[alumniApi - auth, sessions, profiles]
     Network --> PortalAPI[alumniPortalApi - feed, tasks, calendar]
@@ -147,6 +151,7 @@ flowchart TB
     AlumniAPI --> SupabaseAPI[Supabase HTTPS endpoints]
     PortalAPI --> SupabaseAPI
     CommunityAPI --> SupabaseAPI
+    JournalAPI --> SupabaseAPI
 ```
 
 | Module | Responsibility | Important boundary |
@@ -161,3 +166,5 @@ Portal content is fetched in batches with concurrent REST requests. The code doe
 ## Implementation references
 
 [App shell](https://github.com/RobBundy2002/UJLP/blob/main/src/App.js) · [Service modules](https://github.com/RobBundy2002/UJLP/tree/main/src/Services) · [Vite configuration](https://github.com/RobBundy2002/UJLP/blob/main/vite.config.mjs)
+
+See [Journal reader and UJLP Network](Journal-Reader-and-UJLP-Network) for the reader and member portal flows.

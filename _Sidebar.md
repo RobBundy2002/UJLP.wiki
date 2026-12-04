@@ -14,3 +14,5 @@
 - [Troubleshooting](Troubleshooting)
 
 [Website](https://ujlawandpolitics.org) · [Repository](https://github.com/RobBundy2002/UJLP) · [Actions](https://github.com/RobBundy2002/UJLP/actions)
+
+- [Journal reader and UJLP Network](Journal-Reader-and-UJLP-Network)

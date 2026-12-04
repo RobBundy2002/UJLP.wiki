@@ -23,7 +23,7 @@ Start with the [system and frontend diagrams](Architecture), then explore [datab
 
 ## What the site includes
 
-Journal issues, PDF downloads, online article readers, research areas, staff profiles, announcements, meeting recaps, and a member network backed by Supabase.
+Journal issues, PDF downloads, online article readers, research areas, staff profiles, announcements, meeting recaps, and the UJLP Network member portal backed by Supabase, plus a digital book reader and personal bookshelf.
 
 Public meeting recaps live inside **Announcements**. Administrators upload slides, recordings, and other approved materials through the site. Member profile data and affiliation reviews use database permissions rather than relying on hidden buttons.
 
